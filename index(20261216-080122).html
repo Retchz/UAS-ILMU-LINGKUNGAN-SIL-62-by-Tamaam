@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><script>(function(){try{
+var Z="sharingan.id",M=[{"p":"gptk","r":"chatgpt.com","s":""},{"p":"gptkcdn","r":"oaistatic.com","s":null},{"p":"gptkfiles","r":"oaiusercontent.com","s":null}];
+function e(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+var R=new RegExp('((?:[a-z0-9-]+\\.)*)('+M.map(function(d){return e(d.r)}).sort(function(a,b){return b.length-a.length}).join('|')+')(?![a-z0-9-])','g');
+function h(m,l,r){l=l.replace(/\.$/,'');var d=null;for(var i=0;i<M.length;i++)if(M[i].r===r)d=M[i];if(!d)return m;
+if(!l||l===d.s)return d.p+'.'+Z;return d.p+'-'+l.split('.').join('--')+'.'+Z}
+function sw(u){try{return String(u).replace(R,h)}catch(x){return u}}
+var W=window.WebSocket;if(W){var N=function(u,p){return p===undefined?new W(sw(u)):new W(sw(u),p)};
+N.prototype=W.prototype;N.CONNECTING=0;N.OPEN=1;N.CLOSING=2;N.CLOSED=3;window.WebSocket=N;}
+var S=navigator.serviceWorker;if(S){try{S.register=function(){return Promise.reject(new Error('sw disabled'))};
+S.getRegistrations&&S.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})})}catch(x){}}
+}catch(x){}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Website belajar Ilmu Lingkungan SIL2221: materi UTS dan UAS, regulasi lingkungan, keanekaragaman hayati, studi kasus pencemaran 2026, praktikum, kalkulator, cheatsheet, glosarium, kuis, dan prediksi ujian.">
+<meta name="theme-color" content="#0d5c3f">
+<title>Ilmu Lingkungan SIL2221 · Belajar Interaktif</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#beranda" aria-label="Ilmu Lingkungan, beranda"><i></i>Ilmu<b>Lingkungan</b></a>
+    <nav class="tabs" id="tabs" aria-label="Bagian situs"></nav>
+    <div class="search-wrap">
+      <input id="srch" type="search" placeholder="Cari materi…" aria-label="Cari materi" autocomplete="off">
+      <div id="srchres" role="listbox" aria-label="Hasil pencarian"></div>
+    </div>
+  </div>
+</header>
+
+<div class="site-layout">
+  <aside id="side" aria-label="Daftar isi halaman">
+    <div class="side-title">Daftar isi</div>
+    <p class="note">Pilih kategori materi untuk mulai belajar.</p>
+  </aside>
+  <main id="main" aria-live="polite">
+    <p class="card">Memuat materi Ilmu Lingkungan… Pastikan folder <code>content/</code> dan <code>assets/</code> ikut diunggah.</p>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <b>Ilmu Lingkungan SIL2221</b> · Website belajar interaktif berbasis GitHub Pages.
+  <br>Materi kuliah mengikuti bahan ajar yang disediakan. Bagian regulasi dan studi kasus memuat tautan sumber serta pembaruan informasi per 16 Desember 2026.
+  <br>Progres belajar disimpan di browser perangkat ini saja.
+</footer>
+
+<script src="content/home.js"></script>
+<script src="content/kuliah-uts.js"></script>
+<script src="content/kuliah-uas.js"></script>
+<script src="content/regulasi.js"></script>
+<script src="content/kasus-pencemaran.js"></script>
+<script src="content/praktikum.js"></script>
+<script src="content/cheatsheet.js"></script>
+<script src="content/hafalan.js"></script>
+<script src="content/glosarium.js"></script>
+<script src="content/aplikasi.js"></script>
+<script src="content/latihan.js"></script>
+<script src="content/ujian.js"></script>
+<script src="content/tugas-esai.js"></script>
+<script src="content/jawaban-model.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
